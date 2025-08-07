@@ -15,7 +15,7 @@ exports.saveProduct = (product_name, category_id, price, quantity) => {
     );
   });
 };
-// productmodel.js
+
 exports.getAllProducts = () => {
   return new Promise((resolve, reject) => {
     conn.query(
